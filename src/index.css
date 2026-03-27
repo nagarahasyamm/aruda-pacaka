@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Grid layout styling for the South Indian Rashi chart */
+.rasi-box {
+  border: 1px solid #cbd5e1;
+  padding: 0.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  justify-content: center;
+  gap: 0.25rem;
+  position: relative;
+  background: #f8fafc;
+}
+
+.center-box {
+  grid-column: span 2;
+  grid-row: span 2;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+.satru-highlight {
+  background-color: #fee2e2;
+  border-color: #ef4444;
+}
+
+.al-highlight {
+  background-color: #dbeafe;
+  border-color: #3b82f6;
+}
+
+table.dasha-table th {
+  top: 0;
+  position: sticky;
+  background: #f1f5f9;
+  z-index: 10;
+}
+
+@keyframes subtle-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+.animate-subtle-blink { animation: subtle-blink 1.5s infinite ease-in-out; }
